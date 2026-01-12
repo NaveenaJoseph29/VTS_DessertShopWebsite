@@ -1,0 +1,929 @@
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Inika:wght@400;700&family=Inknut+Antiqua:wght@300;400;500;600;700;800;900&family=Inria+Sans:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Italiana&family=Itim&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sansita:ital,wght@0,400;0,700;0,800;0,900;1,400;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ffffff;
+    font-family: "Inria Sans", sans-serif;
+}
+
+/* ===== DESKTOP DEFAULT ===== */
+.navbar {
+    background-color: #FFCCCC;
+    padding: 0px 40px 10px;
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: flex-end;
+}
+
+.navbar-brand img {
+    height: 90px;
+    width: 220px;
+    margin-right: 10px;
+}
+
+
+.navbar-nav {
+    align-items: flex-end;
+}
+
+.nav-link {
+    color: #710125 !important;
+    margin: 0 20px;
+    padding-bottom: 0;
+    font-family: Inria Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+}
+
+.nav-link:hover {
+    color: #D72D52 !important;
+    margin: 0 20px;
+    padding-bottom: 0;
+    font-family: Inria Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+}
+
+
+
+.dropdown-menu {
+    border-radius: 1px;
+    border: 1px solid #000;
+    padding: 12px 0;
+    font-family: Inria Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    margin-top: 30px;
+    color: #710125;
+    background: #F8EBEB;
+}
+
+.dropdown-item {
+    font-family: Inria Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    margin-top: 10px;
+    color: #710125;
+}
+
+
+.dropdown-item:hover {
+    color: #D72D52;
+    background-color: #fff;
+}
+
+/* Search */
+.search-wrapper {
+    position: relative;
+}
+
+.search-input {
+    border-radius: 20px;
+    padding: 7px 42px 7px 18px;
+    border: 1px solid #710125;
+    width: 180px;
+    background-color: #fff;
+}
+
+.search-icon {
+    position: absolute;
+    right: 14px;
+    bottom: 8px;
+    color: #710125;
+}
+
+/* Button */
+.login-btn {
+    border-radius: 20px;
+    border: 1px solid #710125;
+    padding: 7px 22px;
+    color: #710125;
+    background: #fff;
+    white-space: nowrap;
+    font-family: Inria Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 16px;
+}
+
+/* ===== TABLET ===== */
+@media (max-width: 991px) {
+    .navbar {
+        padding: 18px 25px;
+    }
+
+    .navbar-collapse {
+        margin-top: 15px;
+    }
+
+    .navbar-nav {
+        align-items: center;
+    }
+
+    .nav-link {
+        margin: 8px 0;
+    }
+
+    .right-area {
+        flex-direction: column;
+        gap: 12px;
+        margin-top: 12px;
+    }
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 767px) {
+    .navbar-brand {
+        justify-content: center;
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .search-input {
+        width: 100%;
+    }
+
+    .login-btn {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* 1.2 HERO SECTION */
+.carousel-item img {
+    height: 600px;
+    object-fit: cover;
+    object-position: top;
+}
+
+@media (max-width: 768px) {
+    .carousel-item img {
+        height: 250px;
+    }
+}
+
+/* 1.3 OUR PRODUCTS */
+.section-title {
+    color: #710125;
+    margin-bottom: 40px;
+    font-family: Inria Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 32px;
+    text-align: center;
+}
+
+.product-card {
+    background-color: #F8EBEB;
+    border-radius: 18px;
+    padding: 20px;
+    text-align: center;
+    height: 100%;
+}
+
+.product-card img {
+    width: 100%;
+    height: 275px;
+    border-radius: 14px;
+    object-fit: cover;
+}
+
+.product-title {
+    margin-top: 15px;
+    color: #710125;
+    font-family: Inria Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+    text-align: center;
+}
+
+/* 1.4 TESTIMONIALS */
+.testimonial-card {
+    background: #fceeee;
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+.testimonial-content {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.testimonial-text {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.6;
+    color: #000;
+    font-family: Inria Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    text-align: center;
+
+}
+
+.testimonial-author {
+    margin-top: 30px;
+    font-family: Inria Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+    text-align: center;
+}
+
+.wave-img {
+    width: 100%;
+    display: block;
+}
+
+/* Remove carousel arrows */
+.carousel-control-prev,
+.carousel-control-next {
+    display: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .testimonial-content {
+        padding: 40px 20px;
+    }
+
+    .testimonial-text {
+        font-size: 18px;
+    }
+}
+
+/* 1.6 HERO SECTION-2 */
+.hero-section2 {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    padding: 0 40px;
+}
+
+.hero-section2 img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    object-position: top;
+}
+
+.order-btn2 {
+    position: absolute;
+    right: 8%;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: #D72D52;
+    color: #fff;
+    padding: 14px 42px;
+    border-radius: 15px;
+    font-family: Inria Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+    text-align: center;
+    border: ipx solid #000;
+}
+
+.order-btn2:hover {
+    background-color: #D72D52;
+}
+
+@media (max-width: 768px) {
+    .hero-section2 {
+        height: 60vh;
+    }
+
+    .order-btn2 {
+        right: 50%;
+        transform: translate(50%, -50%);
+    }
+}
+
+/* 1.7 FOOTER */
+.footer-wave-wrapper {
+    position: relative;
+    width: 100%;
+    background-color: #FFCCCC;
+}
+
+.footer-wave-wrapper img {
+    width: 100%;
+    display: block;
+}
+
+.wave-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -55%);
+    color: #710125;
+    text-decoration: underline;
+    font-family: Inknut Antiqua;
+    font-weight: 800;
+    font-style: ExtraBold;
+    font-size: 20px;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    background: #FFCCCC;
+    padding: 30px 0;
+    color: #710125;
+}
+
+.footer a {
+    color: #710125;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    font-family: Inria Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+}
+
+.footer h5 {
+    font-weight: 700;
+}
+
+/* EXACT vertical lines */
+.v-line {
+    width: 1.5px;
+    height: 140px;
+    background: #710125;
+    margin: auto;
+}
+
+.social-icon2 {
+    margin-right: 12px;
+    color: #710125;
+    font-family: Inria Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+}
+
+/* Bottom bar */
+.footer-bottom {
+    background: #fff;
+    color: #000;
+    text-align: center;
+    padding: 10px 0;
+    font-family: Inria Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 16px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 767px) {
+    .v-line {
+        display: none;
+    }
+
+    .footer {
+        text-align: center;
+    }
+
+    .wave-text {
+        font-size: 22px;
+    }
+}
+
+/* 2.2 ABOUT */
+.heading-title {
+    font-family: Inria Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 32px;
+    color: #710125;
+}
+
+/* Section Colors */
+.feature-title {
+    color: #710125;
+    font-family: Inria Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+}
+
+/* Center all text */
+section {
+    text-align: center;
+}
+
+.feature-text {
+    color: #000;
+    font-family: Inria Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+}
+
+/* Image */
+.dessert-img {
+    max-width: 100%;
+    height: auto;
+}
+
+.bottom-text {
+    padding: 0 230px;
+}
+
+/* 2.3 ABOUT BRAND */
+.brand-section {
+    background: #F8EBEB;
+    border-radius: 25px;
+    padding: 60px 50px 160px;
+    position: relative;
+    overflow: hidden;
+}
+
+.highlight-text {
+    color: #D72D52;
+    font-family: Inria Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    text-align: justify;
+}
+
+.brand-section p {
+    margin-bottom: 18px;
+    font-family: Inria Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+    text-align: justify;
+}
+
+.dessert-img1 {
+    max-width: 100%;
+    height: 500px;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Bottom Wave Image */
+.wave-container {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+}
+
+.wave-container img {
+    width: 100%;
+    height: 150px;
+    display: block;
+}
+
+.wave-text2 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #fff;
+    font-weight: 700;
+    font-size: 28px;
+    text-align: center;
+    width: 100%;
+    padding: 0 15px;
+}
+
+/* Responsive */
+@media(max-width:768px) {
+    .brand-section {
+        padding: 40px 25px 180px;
+    }
+
+    .wave-text2 {
+        font-size: 20px;
+    }
+}
+
+/* 2.4 STATS */
+.stat-card {
+    border-radius: 25px;
+    padding: 25px 20px;
+    text-align: center;
+    font-weight: 600;
+    height: 100%;
+}
+
+.stat-dark {
+    background-color: #D72D52;
+    color: #fff;
+}
+
+.stat-light {
+    background-color: #F8EBEB;
+    color: #D72D52;
+}
+
+.stat-icon {
+    width: 32px;
+    height: auto;
+    margin-bottom: 12px;
+}
+
+.stat-text {
+    font-family: Inria Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 32px;
+    text-align: center;
+}
+
+@media (max-width: 576px) {
+    .stat-text {
+        font-size: 22px;
+    }
+
+    .stat-icon {
+        width: 38px;
+    }
+}
+
+.card-btn {
+    background-color: #D72D52;
+    border-radius: 15px;
+    padding: 4px 12px;
+    font-family: Inria Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+    border: none;
+    color: white
+}
+
+.product price {
+    font-family: Inter;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+}
+
+/* 11.2 BLOG */
+.blog-title {
+    color: #710125;
+    font-family: Inria Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 32px;
+}
+
+.blog-subtitle {
+    color: #710125;
+    font-family: Inria Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+}
+
+.blog-card {
+    background: #F8EBEB;
+    border-radius: 20px;
+    padding: 15px;
+}
+
+.blog-card img {
+    border-radius: 15px;
+}
+
+.blog-date {
+    color: #710125;
+    font-family: Inria Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+    text-align: center;
+}
+
+.blog-para {
+    font-family: Inria Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    text-align: justify;
+}
+
+.blog-btn {
+    background: #D72D52;
+    color: #fff;
+    border-radius: 30px;
+    padding: 10px 30px;
+}
+
+.blog-btn:hover {
+    background: #D72D52;
+    color: #fff;
+}
+
+/* 12.2 CONTACT */
+.contact-title {
+    color: #710125;
+    font-family: Inria Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 32px;
+    text-align: center;
+}
+
+.contact-para {
+    font-family: Inria Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    text-align: center;
+}
+
+.submit-btn {
+    background: #e6395f;
+    color: #fff;
+    border-radius: 25px;
+    padding: 10px 35px;
+    border: none;
+}
+
+.submit-btn:hover {
+    background: #c72d4f;
+}
+
+.divider {
+    border-left: 2px solid #000;
+    height: 100%;
+}
+
+.address-title {
+    color: #710125;
+    font-family: Inria Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 32px;
+    text-align: start;
+}
+
+.highlight {
+    color: #D72D52;
+    font-family: Inknut Antiqua;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 16px;
+}
+
+.address-para {
+    font-family: Inknut Antiqua;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 16px;
+    color: #000;
+    text-align: start;
+}
+
+@media (max-width: 991px) {
+    .divider {
+        display: none;
+    }
+}
+
+/* 13.2 FAQ */
+.faq-title {
+    color: #710125;
+    margin-bottom: 40px;
+    font-family: Inria Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 32px;
+}
+
+.faq-item {
+    background: #F8EBEB;
+    border-radius: 50px;
+    padding: 18px 25px;
+    margin-bottom: 20px;
+}
+
+.faq-btn {
+    background: none;
+    border: none;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #000;
+}
+
+.faq-icon {
+    font-size: 30px;
+    color: #710125;
+    font-weight: bold;
+    width: 30px;
+    text-align: center;
+    flex-shrink: 0;
+}
+
+.faq-question {
+    font-family: Inria Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+    color: #710125;
+}
+
+.faq-answer {
+    margin-left: 45px;
+    margin-top: 8px;
+    color: #333;
+    font-family: Inria Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    text-align: start;
+}
+
+/* 17.2 ORDER */
+.order-section {
+    padding: 60px 15px;
+    text-align: center;
+}
+
+.order-title2 {
+    color: #710125;
+    margin-bottom: 20px;
+    font-family: Inria Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 32px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+
+}
+
+.order-note2 {
+    font-family: Inria Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    text-align: center;
+
+}
+
+.order-note2 span {
+    color: #e91e63;
+    font-family: Inria Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    text-align: center;
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+    .order-title2 {
+        font-size: 1.9rem;
+    }
+
+    .order-note2 {
+        font-size: 1rem;
+    }
+}
+
+/* 17.3 FORM */
+.req {
+    color: red;
+}
+
+.tab-btn {
+    border: 1px solid #000;
+    border-radius: 15px;
+    padding: 6px 26px;
+    background: #fff;
+    color: #7a1431;
+    font-weight: 500;
+}
+
+.tab-btn.active {
+    background: #FFCCCC;
+}
+
+.submit-btn {
+    background: #e6506e;
+    color: #fff;
+    border: none;
+    padding: 10px 36px;
+    border-radius: 14px;
+    font-size: 18px;
+}
+
+.dividers {
+    border-left: 2px solid #ccc;
+}
+
+@media(max-width:768px) {
+    .divider {
+        display: none;
+    }
+}
+
+/* MODAL */
+.custom-modal {
+    border-radius: 25px;
+    background: #fdeff2;
+    border: none;
+}
+
+.modal-title {
+    color: #710125;
+    font-weight: 600;
+}
+
+.close-btn {
+    background: #e6506e;
+    color: #fff;
+    padding: 10px 28px;
+    border-radius: 14px;
+    border: none;
+    font-size: 18px;
+}
+
+.modal-backdrop.show {
+    opacity: 0.6;
+}
+
+/* 17.4 MAP */
+.main-wrapper {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.map-img2 {
+    width: 100%;
+    height: 200px;
+    display: block;
+}
+
+.title3 {
+    color: #710125;
+    margin-top: 25px;
+    text-align: left;
+    font-family: Inria Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 32px;
+}
+
+.label3 {
+    color: #e91e63;
+    font-size: 22px;
+    font-weight: 600;
+    margin-top: 22px;
+    text-align: left;
+}
+
+.text3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #000;
+    margin-top: 5px;
+    text-align: left;
+}
+
+.contact a {
+    color: #0d6efd;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .title3 {
+        font-size: 24px;
+    }
+
+    .label3 {
+        font-size: 18px;
+    }
+
+    .text3 {
+        font-size: 16px;
+    }
+}

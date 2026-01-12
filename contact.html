@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Page</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- 12.1 NAVBAR-->
+
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid p-0 align-items-end">
+
+            <!-- Brand -->
+            <a class="navbar-brand" href="home.html">
+                <img src="images/logo.png" alt="Logo">
+            </a>
+
+            <!-- Toggle -->
+            <button class="navbar-toggler mb-1" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Content -->
+            <div class="collapse navbar-collapse align-items-end" id="nav">
+
+                <!-- Menu -->
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Desserts
+                        </a>
+
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="all_desserts.html">All Desserts</a></li>
+                            <li><a class="dropdown-item" href="pastries.html">Pastry</a></li>
+                            <li><a class="dropdown-item" href="brownies.html">Brownies</a></li>
+                            <li><a class="dropdown-item" href="tarts.html">Tart</a></li>
+                            <li><a class="dropdown-item" href="tea_cake.html">Tea Cake</a></li>
+                            <li><a class="dropdown-item" href="cup_cake.html">Cup Cake</a></li>
+                            <li><a class="dropdown-item" href="jar_cake.html">Jar Cake</a></li>
+                            <li><a class="dropdown-item" href="combos.html">Combos</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+
+                <!-- Right -->
+                <div class="d-flex align-items-end gap-3 right-area">
+                    <div class="search-wrapper w-100">
+                        <input class="form-control search-input" placeholder="Search">
+                        <i class="bi bi-search search-icon"></i>
+                    </div>
+                    <button class="login-btn">Log In / Sign Up</button>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+
+    <!-- 12.2 CONTACT-->
+    <section class="contact-section">
+        <div class="container py-5">
+            <h2 class="text-center contact-title mb-2">Contact</h2>
+            <p class="text-center contact-para mb-5">
+                We would love to hear from you. Share your thoughts and queries with us!
+            </p>
+
+            <div class="row g-4">
+
+                <!-- Left Form -->
+                <div class="col-lg-6">
+                    <form>
+                        <div class="row g-3">
+                            <div class="col-md-6 text-start">
+                                <label class="fw-bold">Name <span class="text-danger">*</span></label>
+                                <input type="text" class="form-control">
+                            </div>
+                            <div class="col-md-6 text-start">
+                                <label class="fw-bold">Mobile No <span class="text-danger">*</span></label>
+                                <input type="text" class="form-control">
+                            </div>
+
+                            <div class="col-md-6 text-start">
+                                <label class="fw-bold">Email ID <span class="text-danger">*</span></label>
+                                <input type="email" class="form-control">
+                            </div>
+                            <div class="col-md-6 text-start">
+                                <label class="fw-bold">City <span class="text-danger">*</span></label>
+                                <input type="text" class="form-control">
+                            </div>
+
+                            <div class="col-12 text-start">
+                                <label class="fw-bold">Subject <span class="text-danger">*</span></label>
+                                <input type="text" class="form-control">
+                            </div>
+
+                            <div class="col-12 text-start">
+                                <label class="fw-bold">Message <span class="text-danger">*</span></label>
+                                <textarea class="form-control" rows="5"></textarea>
+                            </div>
+
+                            <div class="col-12 text-center mt-3">
+                                <button type="submit" class="submit-btn">Submit</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Divider -->
+                <div class="col-lg-1 d-none d-lg-flex justify-content-center">
+                    <div class="divider"></div>
+                </div>
+
+                <!-- Right Content -->
+                <div class="col-lg-5">
+                    <img src="images/map.png" class="mb-4 w-100" alt="Map" height="200px"
+                        style="object-fit: cover;; object-position: center;">
+
+                    <h4 class="address-title">The Dessert House</h4>
+
+                    <p class="address-para">
+                        <span class="highlight">Registered Address:</span><br>
+                        No. 123, Karaikudi, Tamil Nadu, India.
+                    </p>
+
+                    <p class="address-para">
+                        <span class="highlight">Branches:</span><br>
+                        Sivagangai, Pudukkottai, Madurai, Tiruchirapalli, Thanjavur,
+                        Thirunelveli, Vilupuram, Chennai, Coimbatore.
+                    </p>
+
+                    <p class="address-para">
+                        <span class="highlight">Contact Details:</span><br>
+                        +91-987 654 3210<br>
+                        <a href="mailto:contact@thedesserthouse.in">contact@thedesserthouse.in</a>
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!--12.3 FOOTER-->
+    <section class="footer-section">
+        <div class="footer-wave-wrapper">
+            <img src="images/grey_wave.png" alt="Wave">
+            <div class="wave-text">Quick links</div>
+        </div>
+
+        <!-- ===== FOOTER CONTENT ===== -->
+        <footer class="footer">
+            <div class="container">
+                <div class="row align-items-center gy-4">
+
+                    <!-- Logo -->
+                    <div class="col-md-2 text-md-start text-center">
+                        <img src="images/logo.png" width="200" height="90" alt="Logo">
+
+                    </div>
+
+                    <!-- Line -->
+                    <div class="col-md-1 d-none d-md-flex">
+                        <div class="v-line"></div>
+                    </div>
+
+                    <!-- Links -->
+                    <div class="col-md-2 text-start">
+                        <a href="about.html">About Us</a>
+                        <a href="all_desserts.html">Desserts</a>
+                        <a href="contact.html">Contact</a>
+                        <a href="blog.html">Blogs</a>
+                    </div>
+
+                    <!-- Line -->
+                    <div class="col-md-1 d-none d-md-flex">
+                        <div class="v-line"></div>
+                    </div>
+
+                    <!-- Policies -->
+                    <div class="col-md-2 text-start">
+                        <a href="faq.html">FAQ</a>
+                        <a href="privacy_policy.html">Privacy Policy</a>
+                        <a href="terms_condition.html">Terms & Conditions</a>
+                        <a href="refund_policy.html">Refund Policy</a>
+                    </div>
+
+                    <!-- Line -->
+                    <div class="col-md-1 d-none d-md-flex">
+                        <div class="v-line"></div>
+                    </div>
+
+                    <!-- Contact -->
+                    <div class="col-md-3 text-start">
+                        <p class="social-icon2"><i class="bi bi-telephone-fill me-3"></i>+91 987 654 3210</p>
+                        <p class="social-icon2"><i class="bi bi-envelope-fill me-3"></i>contact@thedesserthouse.in</p>
+                        <div class="social-icons mt-2">
+                            <img src="images/youtube.png" class="me-3">
+                            <img src="images/facebook.png" class="me-3">
+                            <img src="images/instagram.png" class="me-0">
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </footer>
+
+        <!-- ===== BOTTOM BAR ===== -->
+        <div class="footer-bottom">
+            © 2024 @thedesserthousein
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

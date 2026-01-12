@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Terms & Condition Page</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Inika:wght@400;700&family=Inknut+Antiqua:wght@300;400;500;600;700;800;900&family=Inria+Sans:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Italiana&family=Itim&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sansita:ital,wght@0,400;0,700;0,800;0,900;1,400;1,700;1,800;1,900&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #ffffff;
+            font-family: "Inria Sans", sans-serif;
+        }
+
+        /* ===== DESKTOP DEFAULT ===== */
+        .navbar {
+            background-color: #FFCCCC;
+            padding: 0px 40px 10px;
+        }
+
+        .navbar-brand {
+            display: flex;
+            align-items: flex-end;
+        }
+
+        .navbar-brand img {
+            height: 90px;
+            width: 220px;
+            margin-right: 10px;
+        }
+
+
+        .navbar-nav {
+            align-items: flex-end;
+        }
+
+        .nav-link {
+            color: #710125 !important;
+            margin: 0 20px;
+            padding-bottom: 0;
+            font-family: Inria Sans;
+            font-weight: 700;
+            font-style: Bold;
+            font-size: 20px;
+        }
+
+        .nav-link:hover {
+            color: #D72D52 !important;
+            margin: 0 20px;
+            padding-bottom: 0;
+            font-family: Inria Sans;
+            font-weight: 700;
+            font-style: Bold;
+            font-size: 20px;
+        }
+
+
+
+        .dropdown-menu {
+            border-radius: 1px;
+            border: 1px solid #000;
+            padding: 12px 0;
+            font-family: Inria Sans;
+            font-weight: 700;
+            font-style: Bold;
+            font-size: 20px;
+            margin-top: 30px;
+            color: #710125;
+            background: #F8EBEB;
+        }
+
+        .dropdown-item {
+            font-family: Inria Sans;
+            font-weight: 700;
+            font-style: Bold;
+            font-size: 20px;
+            margin-top: 10px;
+            color: #710125;
+        }
+
+
+        .dropdown-item:hover {
+            color: #D72D52;
+            background-color: #fff;
+        }
+
+        /* Search */
+        .search-wrapper {
+            position: relative;
+        }
+
+        .search-input {
+            border-radius: 20px;
+            padding: 7px 42px 7px 18px;
+            border: 1px solid #710125;
+            width: 180px;
+            background-color: #fff;
+        }
+
+        .search-icon {
+            position: absolute;
+            right: 14px;
+            bottom: 8px;
+            color: #710125;
+        }
+
+        /* Button */
+        .login-btn {
+            border-radius: 20px;
+            border: 1px solid #710125;
+            padding: 7px 22px;
+            color: #710125;
+            background: #fff;
+            white-space: nowrap;
+            font-family: Inria Sans;
+            font-weight: 700;
+            font-style: Bold;
+            font-size: 16px;
+        }
+
+        /* ===== TABLET ===== */
+        @media (max-width: 991px) {
+            .navbar {
+                padding: 18px 25px;
+            }
+
+            .navbar-collapse {
+                margin-top: 15px;
+            }
+
+            .navbar-nav {
+                align-items: center;
+            }
+
+            .nav-link {
+                margin: 8px 0;
+            }
+
+            .right-area {
+                flex-direction: column;
+                gap: 12px;
+                margin-top: 12px;
+            }
+        }
+
+        /* ===== MOBILE ===== */
+        @media (max-width: 767px) {
+            .navbar-brand {
+                justify-content: center;
+                width: 100%;
+                margin-bottom: 10px;
+            }
+
+            .search-input {
+                width: 100%;
+            }
+
+            .login-btn {
+                width: 100%;
+                text-align: center;
+            }
+        }
+
+
+        .policy-wrapper {
+            background-color: #F8EBEB;
+            border-radius: 20px;
+            padding: 30px;
+        }
+
+        .policy-title {
+            color: #710125;
+            text-align: center;
+            font-family: Inria Sans;
+            font-weight: 700;
+            font-style: Bold;
+            font-size: 32px;
+        }
+
+        .policy-note {
+            text-align: center;
+            color: #000;
+            font-family: Inria Sans;
+            font-weight: 700;
+            font-style: Bold;
+            font-size: 20px;
+        }
+
+        .policy-section2 h6 {
+            margin-top: 20px;
+            margin-bottom: 20px;
+            font-family: Inria Sans;
+            font-weight: 700;
+            font-style: Bold;
+            font-size: 24px;
+            color: #710125;
+        }
+
+        .policy-section ul {
+            padding-left: 18px;
+        }
+
+        .policy-section ul li {
+            margin-bottom: 6px;
+            font-family: Inria Sans;
+            font-weight: 700;
+            font-style: Bold;
+            font-size: 18px;
+        }
+
+        .policy-para {
+            font-family: Inria Sans;
+            font-weight: 700;
+            font-style: Bold;
+            font-size: 18px;
+        }
+
+        .policy-footer {
+            font-size: 14px;
+            margin-top: 20px;
+            font-family: Inria Sans;
+            font-weight: 700;
+            font-style: Bold;
+            font-size: 18px;
+        }
+
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .footer-wave-wrapper {
+            position: relative;
+            width: 100%;
+            background-color: #FFCCCC;
+        }
+
+        .footer-wave-wrapper img {
+            width: 100%;
+            display: block;
+        }
+
+        .wave-text {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -55%);
+            color: #710125;
+            text-decoration: underline;
+            font-family: Inknut Antiqua;
+            font-weight: 800;
+            font-style: ExtraBold;
+            font-size: 20px;
+        }
+
+        .footer {
+            background: #FFCCCC;
+            padding: 30px 0;
+            color: #710125;
+        }
+
+        .footer a {
+            color: #710125;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            font-family: Inria Sans;
+            font-weight: 700;
+            font-style: Bold;
+            font-size: 20px;
+        }
+
+        .footer h5 {
+            font-weight: 700;
+        }
+
+        /* EXACT vertical lines */
+        .v-line {
+            width: 1.5px;
+            height: 140px;
+            background: #710125;
+            margin: auto;
+        }
+
+        .social-icon2 {
+            margin-right: 12px;
+            color: #710125;
+            font-family: Inria Sans;
+            font-weight: 700;
+            font-style: Bold;
+            font-size: 20px;
+        }
+
+        /* Bottom bar */
+        .footer-bottom {
+            background: #fff;
+            color: #000;
+            text-align: center;
+            padding: 10px 0;
+            font-family: Inria Sans;
+            font-weight: 700;
+            font-style: Bold;
+            font-size: 16px;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 767px) {
+            .v-line {
+                display: none;
+            }
+
+            .footer {
+                text-align: center;
+            }
+
+            .wave-text {
+                font-size: 22px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- 15.1 NAVBAR-->
+
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid p-0 align-items-end">
+
+            <!-- Brand -->
+            <a class="navbar-brand" href="home.html">
+                <img src="images/logo.png" alt="Logo">
+            </a>
+
+            <!-- Toggle -->
+            <button class="navbar-toggler mb-1" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Content -->
+            <div class="collapse navbar-collapse align-items-end" id="nav">
+
+                <!-- Menu -->
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Desserts
+                        </a>
+
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="all_desserts.html">All Desserts</a></li>
+                            <li><a class="dropdown-item" href="pastries.html">Pastry</a></li>
+                            <li><a class="dropdown-item" href="brownies.html">Brownies</a></li>
+                            <li><a class="dropdown-item" href="tarts.html">Tart</a></li>
+                            <li><a class="dropdown-item" href="tea_cake.html">Tea Cake</a></li>
+                            <li><a class="dropdown-item" href="cup_cake.html">Cup Cake</a></li>
+                            <li><a class="dropdown-item" href="jar_cake.html">Jar Cake</a></li>
+                            <li><a class="dropdown-item" href="combos.html">Combos</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+
+                <!-- Right -->
+                <div class="d-flex align-items-end gap-3 right-area">
+                    <div class="search-wrapper w-100">
+                        <input class="form-control search-input" placeholder="Search">
+                        <i class="bi bi-search search-icon"></i>
+                    </div>
+                    <button class="login-btn">Log In / Sign Up</button>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+
+    <!-- 15.2 TERMS AND CONDITION-->
+    <section class="terms & condition">
+        <div class="container py-5">
+            <div class="row justify-content-center">
+                <div class="col-lg-12 col-md-10 col-12">
+
+                    <h4 class="policy-title mb-2">The Dessert House – Terms and Conditions </h4>
+
+                    <div class="policy-wrapper mt-4 policy-section2">
+
+                        <h6>Introduction</h6>
+
+                        <ul>
+                            <li>Website owned by Bake Wish Pvt. Ltd., Tamil Nadu, India.</li>
+                            <li>By ordering, you agree to these terms.</li>
+                        </ul>
+
+                        <h6>Orders</h6>
+                        <ul>
+                            <li>Provide accurate details and valid payment info.</li>
+                            <li>Orders are subject to availability and confirmation.</li>
+                            <li>Food/Goods are for personal use only (not resale).</li>
+                        </ul>
+
+                        <h6>Prices and Payments</h6>
+                        <ul>
+                            <li>Prices may vary; final price confirmed at checkout.</li>
+                            <li>Payment online via UPI/Net Banking/Cards; details secured via payment gateway.</li>
+                            <li>The Dessert House never asks for banking PINs, OTPs, etc.</li>
+                        </ul>
+
+                        <h6>Delivery</h6>
+                        <ul>
+                            <li>Delivery time is approximate; delays possible.</li>
+                            <li>Risk passes to customer once delivered.</li>
+                            <li>Only one delivery attempt; wrong address/unavailable recipient counts as delivered.</li>
+                            <li>No deliveries on national holidays or in case of natural calamities/curfews.</li>
+                        </ul>
+
+                        <h6>Cancellations and Refunds</h6>
+                        <ul>
+                            <li>Refer to website cancellation policy.</li>
+                            <li>Once confirmed, orders cannot usually be modified/cancelled.</li>
+                        </ul>
+
+                        <h6>Complaints</h6>
+                        <ul>
+                            <li>Must be raised within 24 hours of delivery (care@thedesserthouse.com).</li>
+                            <li>Images are for reference; actual product may vary.</li>
+                        </ul>
+
+                        <h6>Liability</h6>
+                        <ul>
+                            <li>The Dessert House is not liable for indirect losses, late deliveries, or third-party
+                                website content.</li>
+                            <li>Liability (if any) is limited to the order value.</li>
+                            <li>Not liable for allergies/health issues if not disclosed</li>
+                        </ul>
+
+                        <h6>General</h6>
+                        <ul>
+                            <li>Indian law governs; jurisdiction of India.</li>
+                            <li>Terms may change without notice.</li>
+                            <li>Personal details may be used for transactional/promotional SMS, Email, WhatsApp.</li>
+                            <li>Fraudulent orders may be reported to authorities.</li>
+                        </ul>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!--15.3 FOOTER-->
+    <section class="footer-section">
+        <div class="footer-wave-wrapper">
+            <img src="images/grey_wave.png" alt="Wave">
+            <div class="wave-text">Quick links</div>
+        </div>
+
+        <!-- ===== FOOTER CONTENT ===== -->
+        <footer class="footer">
+            <div class="container">
+                <div class="row align-items-center gy-4">
+
+                    <!-- Logo -->
+                    <div class="col-md-2 text-md-start text-center">
+                        <img src="images/logo.png" width="200" height="90" alt="Logo">
+
+                    </div>
+
+                    <!-- Line -->
+                    <div class="col-md-1 d-none d-md-flex">
+                        <div class="v-line"></div>
+                    </div>
+
+                    <!-- Links -->
+                    <div class="col-md-2 text-start">
+                        <a href="about.html">About Us</a>
+                        <a href="all_desserts.html">Desserts</a>
+                        <a href="contact.html">Contact</a>
+                        <a href="blog.html">Blogs</a>
+                    </div>
+
+                    <!-- Line -->
+                    <div class="col-md-1 d-none d-md-flex">
+                        <div class="v-line"></div>
+                    </div>
+
+                    <!-- Policies -->
+                    <div class="col-md-2 text-start">
+                        <a href="faq.html">FAQ</a>
+                        <a href="privacy_policy.html">Privacy Policy</a>
+                        <a href="terms_condition.html">Terms & Conditions</a>
+                        <a href="refund_policy.html">Refund Policy</a>
+                    </div>
+
+                    <!-- Line -->
+                    <div class="col-md-1 d-none d-md-flex">
+                        <div class="v-line"></div>
+                    </div>
+
+                    <!-- Contact -->
+                    <div class="col-md-3 text-start">
+                        <p class="social-icon2"><i class="bi bi-telephone-fill me-3"></i>+91 987 654 3210</p>
+                        <p class="social-icon2"><i class="bi bi-envelope-fill me-3"></i>contact@thedesserthouse.in</p>
+                        <div class="social-icons mt-2">
+                            <img src="images/youtube.png" class="me-3">
+                            <img src="images/facebook.png" class="me-3">
+                            <img src="images/instagram.png" class="me-0">
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </footer>
+
+        <!-- ===== BOTTOM BAR ===== -->
+        <div class="footer-bottom">
+            © 2024 @thedesserthousein
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
